@@ -36,6 +36,7 @@ This module creates the following resources.
 * database_route_tags (Optional) - User need to supply the database_route_tags if they want to add additional tags
 * eip_tags (Optional) - User need to supply the eip_tags if they want to add additional tags
 * nat_tags (Optional) - User need to supply the nat_tags if they want to add additional tags
+* vpc_peering_required (Optional) - By default it will be true, I will enable the peering connection between crated VPC and default VPC
 
 ### Outputs
 * vpc_id - Lists the VPC id 
